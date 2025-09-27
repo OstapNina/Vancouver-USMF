@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" version="1.0">
+  <info>
+    <title>Vancouver Moldova</title>
+    <id>http://www.zotero.org/styles/vancouver-moldova</id>
+    <link href="http://www.zotero.org/styles/vancouver-moldova" rel="self"/>
+    <author>
+      <name>Nina Ostap</name>
+    </author>
+    <category citation-format="numeric"/>
+    <category field="medicine"/>
+    <updated>2025-09-27T14:00:00+00:00</updated>
+  </info>
+
+  <macro name="author">
+    <names variable="author">
+      <name and="text" initialize-with=". " delimiter=", "/>
+    </names>
+  </macro>
+
+  <macro name="title">
+    <text variable="title"/>
+  </macro>
+
+  <macro name="journal">
+    <text term="in" prefix="În: " variable="container-title"/>
+  </macro>
+
+  <macro name="publisher">
+    <group>
+      <text variable="publisher"/>
+      <text variable="publisher-place" prefix=". "/>
+    </group>
+  </macro>
+
+  <macro name="issued">
+    <date variable="issued">
+      <date-part name="year"/>
+    </date>
+  </macro>
+
+  <macro name="pages">
+    <text variable="page" prefix="pp. "/>
+  </macro>
+
+  <macro name="ISSN">
+    <text variable="ISSN" prefix=". ISSN: "/>
+  </macro>
+
+  <citation>
+    <layout prefix="" suffix=". " delimiter=", ">
+      <text macro="author"/>
+      <text macro="title"/>
+      <text macro="journal"/>
+      <text macro="issued"/>
+      <text macro="pages"/>
+      <text macro="ISSN"/>
+    </layout>
+  </citation>
+
+  <bibliography>
+    <layout hanging-indent="true" line-spacing="1.0" delimiter=". ">
+      <text macro="author"/>
+      <text macro="title"/>
+      <text macro="journal"/>
+      <text macro="issued"/>
+      <text macro="pages"/>
+      <text macro="ISSN"/>
+    </layout>
+  </bibliography>
+
+</style>
